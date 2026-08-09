@@ -1,0 +1,1368 @@
+<!doctype html>
+<html lang="lv" class="js">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Biedrība “Ilgas” — Daugavpils · cilvēkiem ar kustību traucējumiem</title>
+<meta name="description" content="Invalīdu ar kustību traucējumiem biedrība “Ilgas” Daugavpilī. Dibināta 2002. gadā, sabiedriskā labuma organizācija. Nodarbinātība, pasākumi, ekskursijas un atbalsts cilvēkiem ar kustību traucējumiem." />
+<meta name="theme-color" content="#FBF8F3" />
+<meta property="og:title" content="Biedrība “Ilgas” — Daugavpils" />
+<meta property="og:description" content="Kopā kopš 2002. gada." />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="lv_LV" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<!-- Manrope + Inter Tight — abiem ir pilns kirilicas apakškopums.
+     Daugavpilī lapu lasīs arī krieviski, tāpēc tas ir obligāti. -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NGO",
+  "name": "Invalīdu ar kustību traucējumiem biedrība “Ilgas”",
+  "alternateName": "Biedrība “Ilgas”",
+  "foundingDate": "2002-11-22",
+  "telephone": "+371 22830034",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Vienības iela 4–25",
+    "addressLocality": "Daugavpils",
+    "postalCode": "LV-5401",
+    "addressCountry": "LV"
+  },
+  "identifier": "40008071196",
+  "areaServed": "Daugavpils",
+  "knowsLanguage": ["lv", "ru"]
+}
+</script>
+
+<script>
+  setTimeout(function () {
+    if (!window.__animReady) document.documentElement.classList.add('no-anim');
+  }, 3000);
+  // Pieejamības iestatījumus liekam pirms pirmās krāsošanas, lai lapa
+  // neuzplaiksnī parastajā skatā, ja lietotājs izvēlējies lielu fontu.
+  try {
+    var a = JSON.parse(localStorage.getItem('ilgas-a11y') || '{}');
+    if (a.fs) document.documentElement.style.setProperty('--fscale', a.fs);
+    if (a.contrast) document.documentElement.dataset.contrast = a.contrast;
+    if (a.motion) document.documentElement.dataset.motion = a.motion;
+  } catch (e) {}
+</script>
+
+<style>
+/* ═══════════════════════════════════════════════════════════════
+   Biedrība "Ilgas" — Daugavpils
+   Dizaina marķieri: cieņa, nevis žēlums. Dziļš indigo, silts
+   dzintars, krēmpapīrs. Lieli burti, plati klikšķināmie laukumi,
+   augsts kontrasts pēc noklusējuma. Vizuālā valoda ir svinīga,
+   nevis "medicīniska" — biedrība rīko ekskursijas un ballītes,
+   ne ārstē cilvēkus.
+   ═══════════════════════════════════════════════════════════════ */
+:root{
+  --ink:#191A2B;
+  --ink-2:#2C2E45;
+  --mute:#565A73;
+  --faint:#83879E;
+  --paper:#FBF8F3;
+  --paper-2:#F4F0E7;
+  --paper-3:#EBE5D8;
+  --line:#DDD5C4;
+  --line-2:#C7BDA8;
+  --gold:#B07A22;
+  --gold-2:#8E6015;
+  --gold-soft:#F7EAD0;
+  --teal:#1F5E5B;
+  --teal-soft:#DCEBE9;
+  --r:6px;
+  --ease:cubic-bezier(.22,.85,.28,1);
+  --ease-soft:cubic-bezier(.4,0,.2,1);
+  --bar:34px;
+  --nav:74px;
+  --fscale:1;
+}
+
+/* ── AUGSTA KONTRASTA REŽĪMS ──────────────────────────────── */
+html[data-contrast="high"]{
+  --ink:#000000;
+  --ink-2:#000000;
+  --mute:#1C1C1C;
+  --faint:#333333;
+  --paper:#FFFFFF;
+  --paper-2:#FFFFFF;
+  --paper-3:#F2F2F2;
+  --line:#000000;
+  --line-2:#000000;
+  --gold:#7A4E00;
+  --gold-2:#5E3C00;
+  --gold-soft:#FFF3D6;
+  --teal:#004D48;
+  --teal-soft:#DFF2F0;
+}
+html[data-contrast="high"] .sec--ink{background:#000}
+html[data-contrast="high"] .card,
+html[data-contrast="high"] .stat,
+html[data-contrast="high"] .doc{border-width:2px}
+html[data-contrast="high"] .btn--fill{background:#000;color:#fff}
+html[data-contrast="high"] .hero::before,
+html[data-contrast="high"] .hero::after{display:none}
+
+/* ── SAMAZINĀTA KUSTĪBA (lietotāja izvēle) ────────────────── */
+html[data-motion="off"] *,
+html[data-motion="off"] *::before,
+html[data-motion="off"] *::after{
+  animation-duration:.001ms !important;
+  transition-duration:.001ms !important;
+}
+html[data-motion="off"] [data-rv]{opacity:1 !important;transform:none !important;filter:none !important}
+
+*,*::before,*::after{box-sizing:border-box}
+html{font-size:calc(100% * var(--fscale));scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Inter Tight',system-ui,-apple-system,'Segoe UI',sans-serif;
+  font-size:1.075rem;
+  line-height:1.68;
+  -webkit-font-smoothing:antialiased;
+  padding-top:var(--bar);
+  overflow-x:hidden;
+}
+
+h1,h2,h3,h4{font-family:'Manrope',system-ui,sans-serif;font-weight:700;line-height:1.18;margin:0;letter-spacing:-.018em}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit}
+
+.wrap{width:min(1180px,calc(100% - 2.6rem));margin-inline:auto}
+.narrow{width:min(820px,calc(100% - 2.6rem));margin-inline:auto}
+
+/* ── melnraksta josla ─────────────────────────────────────── */
+.demobar{
+  position:fixed;inset:0 0 auto 0;height:var(--bar);z-index:120;
+  display:flex;align-items:center;justify-content:center;gap:.6rem;
+  background:var(--ink);color:#F2EFE8;
+  font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;
+}
+.demobar .dot{width:6px;height:6px;border-radius:50%;background:var(--gold);flex:none}
+.demobar b{font-weight:700;letter-spacing:.09em}
+@media (max-width:560px){ .demobar{font-size:.6rem;letter-spacing:.08em} }
+
+.progress{position:fixed;top:var(--bar);left:0;right:0;height:3px;z-index:119;
+  background:var(--gold);transform:scaleX(0);transform-origin:0 50%}
+
+/* ── navigācija ───────────────────────────────────────────── */
+.nav{
+  position:fixed;top:var(--bar);left:0;right:0;z-index:110;min-height:var(--nav);
+  display:flex;align-items:center;border-bottom:1px solid transparent;
+  transition:background .4s var(--ease-soft), border-color .4s;
+}
+.nav.scrolled{background:rgba(251,248,243,.95);backdrop-filter:blur(14px);border-bottom-color:var(--line)}
+html[data-contrast="high"] .nav.scrolled{background:#fff}
+.nav__in{display:flex;align-items:center;justify-content:space-between;gap:1rem;width:100%;padding-block:.6rem;flex-wrap:nowrap}
+
+.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none;flex:none}
+.logo svg{width:40px;height:40px;flex:none}
+.mark-ring{fill:none;stroke:var(--teal);stroke-width:1.6;stroke-linecap:round}
+.mark-fig{fill:none;stroke:var(--gold);stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.logo__t{display:flex;flex-direction:column;line-height:1.14}
+.logo__n{font-family:'Manrope',sans-serif;font-size:1.06rem;font-weight:800;letter-spacing:-.01em}
+.logo__r{font-size:.63rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:500}
+
+.nav__links{display:flex;gap:1.5rem;align-items:center;flex:0 0 auto}
+.nav__links a{
+  text-decoration:none;font-size:.9rem;font-weight:500;color:var(--ink-2);
+  position:relative;padding:.35rem 0;transition:color .25s;white-space:nowrap;
+}
+.nav__links a::after{content:'';position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--gold);
+  transform:scaleX(0);transform-origin:0 50%;transition:transform .35s var(--ease)}
+.nav__links a:hover::after{transform:scaleX(1)}
+/* Saites paslēpjam pēc patiesā platuma, ko izmēra JS (fitNav) — mediju
+   vaicājumu em vienmēr rēķina no pārlūka noklusējuma un NEIEVĒRO mūsu
+   palielināto html font-size, tāpēc pie 132% burtiem tas nenostrādātu. */
+.nav.compact .nav__links{display:none}
+/* Grīda gadījumam, ja JS nav nostrādājis. */
+@media (max-width:900px){ .nav__links{display:none} }
+
+.nav__right{display:flex;align-items:center;gap:.6rem;flex:none}
+
+/* ── izvēlne mazākos ekrānos / lielākos burtos ────────────── */
+.menubtn{
+  display:none;align-items:center;justify-content:center;cursor:pointer;
+  width:2.6rem;height:2.6rem;border:1px solid var(--line-2);border-radius:var(--r);
+  background:rgba(255,255,255,.55);transition:border-color .3s;
+}
+.menubtn:hover{border-color:var(--ink)}
+.menubtn svg{width:20px;height:20px;fill:none;stroke:var(--ink);stroke-width:1.9;stroke-linecap:round}
+.menubtn .x{display:none}
+.menubtn[aria-expanded="true"] .b{display:none}
+.menubtn[aria-expanded="true"] .x{display:block}
+.nav.compact .menubtn{display:inline-flex}
+@media (max-width:900px){ .menubtn{display:inline-flex} }
+
+.mobmenu{
+  position:fixed;top:calc(var(--bar) + var(--nav));left:0;right:0;z-index:105;
+  background:var(--paper);border-bottom:1px solid var(--line);
+  box-shadow:0 22px 44px -30px rgba(25,26,43,.4);
+  display:none;padding:.7rem 0 1.2rem;max-height:calc(100vh - var(--bar) - var(--nav));overflow-y:auto;
+}
+.mobmenu.open{display:block}
+html[data-contrast="high"] .mobmenu{background:#fff;border-bottom-width:2px}
+.mobmenu a{
+  display:block;text-decoration:none;font-weight:600;font-size:1.05rem;
+  padding:.85rem .2rem;border-bottom:1px solid var(--line);
+}
+.mobmenu a:last-of-type{border-bottom:0}
+.mobmenu .btn{width:100%;margin-top:1rem}
+
+.lang{position:relative;display:flex;padding:3px;border:1px solid var(--line-2);border-radius:999px;background:rgba(255,255,255,.55)}
+.lang__pill{position:absolute;top:3px;bottom:3px;border-radius:999px;background:var(--ink);
+  transition:transform .42s var(--ease), width .42s var(--ease);z-index:0}
+.lang button{position:relative;z-index:1;border:0;background:none;cursor:pointer;
+  padding:.3rem .6rem;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--mute);font-weight:600;transition:color .3s;border-radius:999px}
+.lang button[aria-pressed="true"]{color:var(--paper)}
+html[data-contrast="high"] .lang button[aria-pressed="true"]{color:#fff}
+
+.a11ybtn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  border:1px solid var(--line-2);background:rgba(255,255,255,.55);border-radius:999px;
+  padding:.42rem .8rem;font-size:.78rem;font-weight:600;transition:border-color .3s, background .3s;
+}
+.a11ybtn:hover{border-color:var(--ink)}
+.a11ybtn svg{width:17px;height:17px;fill:none;stroke:var(--teal);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.a11ybtn__lb{display:inline}
+@media (max-width:640px){ .a11ybtn__lb{display:none} }
+
+/* ── pieejamības panelis ──────────────────────────────────── */
+.a11y{
+  position:fixed;top:calc(var(--bar) + var(--nav) + 6px);right:1.3rem;z-index:130;
+  width:min(330px,calc(100vw - 2rem));background:var(--paper);
+  border:2px solid var(--ink);border-radius:var(--r);
+  box-shadow:0 24px 60px -34px rgba(25,26,43,.55);
+  padding:1.3rem;display:none;
+}
+.a11y.open{display:block}
+.a11y h3{font-size:1.05rem;margin-bottom:.25rem}
+.a11y__s{font-size:.85rem;color:var(--mute);margin-bottom:1.15rem}
+.a11y__g{margin-bottom:1.1rem}
+.a11y__lb{font-size:.72rem;letter-spacing:.11em;text-transform:uppercase;color:var(--mute);font-weight:600;margin-bottom:.5rem;display:block}
+.a11y__row{display:flex;gap:.4rem}
+.a11y__row button{
+  flex:1;cursor:pointer;border:1px solid var(--line-2);background:var(--paper);
+  border-radius:var(--r);padding:.55rem .3rem;font-weight:600;font-size:.86rem;
+  transition:background .25s, border-color .25s, color .25s;
+}
+.a11y__row button:hover{border-color:var(--ink)}
+.a11y__row button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+html[data-contrast="high"] .a11y__row button[aria-pressed="true"]{background:#000;color:#fff}
+.a11y__row button.s1{font-size:.82rem}
+.a11y__row button.s2{font-size:.96rem}
+.a11y__row button.s3{font-size:1.12rem}
+.a11y__reset{
+  width:100%;cursor:pointer;border:0;background:none;color:var(--mute);
+  font-size:.8rem;text-decoration:underline;padding:.4rem 0 0;
+}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.6rem;cursor:pointer;
+  padding:.82rem 1.5rem;border-radius:var(--r);border:2px solid transparent;
+  font-size:.94rem;font-weight:600;text-decoration:none;
+  transition:background .3s var(--ease-soft), color .3s, border-color .3s, transform .3s var(--ease);
+}
+.btn--fill{background:var(--ink);color:var(--paper)}
+.btn--fill:hover{background:var(--teal);transform:translateY(-2px)}
+.btn--gold{background:var(--gold);color:#FFFBF2}
+.btn--gold:hover{background:var(--gold-2);transform:translateY(-2px)}
+.btn--line{border-color:var(--line-2);color:var(--ink)}
+.btn--line:hover{border-color:var(--ink);background:rgba(255,255,255,.7);transform:translateY(-2px)}
+.btn--sm{padding:.55rem 1.05rem;font-size:.85rem;border-width:1px}
+.btn__ar{width:15px;height:15px;flex:none;transition:transform .34s var(--ease)}
+.btn:hover .btn__ar{transform:translateX(4px)}
+@media (max-width:760px){ .nav .btn--gold{display:none} }
+
+/* ── hero ─────────────────────────────────────────────────── */
+.hero{position:relative;padding:calc(var(--nav) + 4.6rem) 0 4rem;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-18%;right:-10%;width:52vw;height:52vw;max-width:700px;max-height:700px;
+  background:radial-gradient(circle at 50% 50%, rgba(176,122,34,.14), rgba(176,122,34,0) 66%);border-radius:50%}
+.hero::after{content:'';position:absolute;bottom:-26%;left:-14%;width:44vw;height:44vw;max-width:580px;max-height:580px;
+  background:radial-gradient(circle at 50% 50%, rgba(31,94,91,.12), rgba(31,94,91,0) 68%);border-radius:50%}
+.hero__in{position:relative;z-index:2;max-width:64ch}
+.eyebrow{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--teal);font-weight:700;margin-bottom:1.35rem;display:block}
+.hero h1{font-size:clamp(2.3rem,5.4vw,4rem);line-height:1.1;margin-bottom:1.5rem;letter-spacing:-.026em}
+.hero h1 .em{color:var(--gold-2)}
+.hero__lead{font-size:1.16rem;color:var(--ink-2);max-width:54ch;margin-bottom:2.1rem}
+.hero__cta{display:flex;flex-wrap:wrap;gap:.85rem;margin-bottom:2.6rem}
+
+.official{
+  display:inline-flex;align-items:center;gap:.85rem;padding:.72rem 1.1rem;
+  border:1px solid var(--line);border-radius:var(--r);background:rgba(255,255,255,.6);
+  font-size:.87rem;color:var(--mute);max-width:100%;flex-wrap:wrap;
+}
+.official b{color:var(--ink);font-weight:600}
+.official__sep{width:1px;height:18px;background:var(--line-2)}
+@media (max-width:520px){ .official__sep{display:none} }
+
+/* ── skaitļi ──────────────────────────────────────────────── */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+@media (max-width:900px){ .stats{grid-template-columns:1fr 1fr} }
+.stat{
+  padding:1.7rem 1.4rem;border:1px solid var(--line);border-radius:var(--r);
+  background:var(--paper);
+}
+.stat__n{font-family:'Manrope',sans-serif;font-size:clamp(2rem,4vw,2.9rem);font-weight:800;
+  color:var(--gold-2);line-height:1;margin-bottom:.5rem;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.stat__l{font-size:.9rem;color:var(--mute);line-height:1.45}
+
+/* ── sekcijas ─────────────────────────────────────────────── */
+.sec{padding:5rem 0;position:relative}
+.sec--alt{background:var(--paper-2)}
+.sec--ink{background:var(--ink);color:var(--paper)}
+.sec--ink .eyebrow{color:#D8AE63}
+.sec--ink .sec__lead{color:#BFC2D2}
+.sec__head{margin-bottom:2.9rem;max-width:66ch}
+.sec__head h2{font-size:clamp(1.75rem,3.6vw,2.6rem);margin-bottom:1rem;letter-spacing:-.024em}
+.sec__lead{color:var(--mute);font-size:1.06rem;max-width:56ch}
+
+/* ── mērķu saraksts ───────────────────────────────────────── */
+.goals{display:grid;grid-template-columns:1fr 1fr;gap:0 3rem}
+@media (max-width:820px){ .goals{grid-template-columns:1fr} }
+.goal{display:grid;grid-template-columns:auto 1fr;gap:1rem;padding:1.05rem 0;border-bottom:1px solid var(--line);align-items:start}
+.goal__n{font-family:'Manrope',sans-serif;font-weight:800;color:var(--gold);font-size:.9rem;min-width:1.6rem;padding-top:.15rem}
+.goal p{font-size:.98rem;color:var(--ink-2)}
+
+/* ── darbību kartes ───────────────────────────────────────── */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+@media (max-width:980px){ .cards{grid-template-columns:1fr 1fr} }
+@media (max-width:640px){ .cards{grid-template-columns:1fr} }
+.card{
+  padding:2rem 1.7rem;border:1px solid var(--line);border-radius:var(--r);background:var(--paper);
+  display:flex;flex-direction:column;gap:.75rem;position:relative;overflow:hidden;
+  transition:border-color .35s, transform .35s var(--ease), box-shadow .35s var(--ease);
+}
+.card::before{content:'';position:absolute;inset:auto 0 0 0;height:3px;background:var(--gold);
+  transform:scaleX(0);transform-origin:0 50%;transition:transform .45s var(--ease)}
+.card:hover{transform:translateY(-4px);box-shadow:0 20px 46px -32px rgba(25,26,43,.4)}
+.card:hover::before{transform:scaleX(1)}
+.card__ic{width:42px;height:42px;border-radius:var(--r);background:var(--teal-soft);display:grid;place-items:center;margin-bottom:.35rem}
+.card__ic svg{width:21px;height:21px;fill:none;stroke:var(--teal);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:1.2rem}
+.card p{color:var(--mute);font-size:.95rem}
+
+/* ── nodarbinātības izcēlums ──────────────────────────────── */
+.spot{display:grid;grid-template-columns:1.1fr .9fr;gap:3.4rem;align-items:center}
+@media (max-width:900px){ .spot{grid-template-columns:1fr;gap:2.2rem} }
+.award{
+  border:1px solid rgba(242,239,232,.2);border-radius:var(--r);padding:2rem 1.8rem;
+  background:rgba(255,255,255,.05);
+}
+.award__t{display:flex;align-items:center;gap:.8rem;margin-bottom:1.1rem}
+.award__t svg{width:34px;height:34px;fill:none;stroke:#D8AE63;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.award__t b{font-family:'Manrope',sans-serif;font-size:1.06rem;font-weight:700;line-height:1.3}
+.award p{color:#BFC2D2;font-size:.95rem}
+.award__src{font-size:.78rem;color:#8A8FA6;margin-top:1rem;display:block}
+
+/* ── laika josla ──────────────────────────────────────────── */
+.tl{position:relative;padding-left:2.6rem}
+.tl::before{content:'';position:absolute;left:7px;top:.5rem;bottom:.5rem;width:2px;background:var(--line)}
+.tl__l{position:absolute;left:7px;top:.5rem;width:2px;background:var(--gold);height:0;transform-origin:50% 0}
+.tli{position:relative;padding-bottom:1.9rem}
+.tli::before{content:'';position:absolute;left:-2.6rem;top:.45rem;width:16px;height:16px;border-radius:50%;
+  background:var(--paper);border:2px solid var(--gold);z-index:1}
+.tli__y{font-family:'Manrope',sans-serif;font-weight:800;color:var(--gold-2);font-size:.88rem;letter-spacing:.04em;margin-bottom:.2rem}
+.tli h4{font-size:1.08rem;margin-bottom:.28rem}
+.tli p{color:var(--mute);font-size:.95rem}
+
+/* ── aizvietojama satura marķieris ────────────────────────── */
+.ph{border-bottom:1px dashed var(--gold);padding-bottom:1px;cursor:help}
+.phbox{border:1px dashed var(--line-2);border-radius:var(--r);padding:1.2rem 1.35rem;background:rgba(176,122,34,.05)}
+.phtag{display:inline-flex;align-items:center;gap:.42rem;font-size:.68rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--gold-2);font-weight:700;margin-bottom:.7rem}
+.phtag::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold)}
+
+/* ── divkolonna ───────────────────────────────────────────── */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3.4rem;align-items:start}
+@media (max-width:900px){ .split{grid-template-columns:1fr;gap:2.2rem} }
+
+/* ── soļi ─────────────────────────────────────────────────── */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;counter-reset:s}
+@media (max-width:820px){ .steps{grid-template-columns:1fr} }
+.step{position:relative;padding-top:2.9rem}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;
+  width:2rem;height:2rem;border-radius:50%;background:var(--gold-soft);color:var(--gold-2);
+  display:grid;place-items:center;font-family:'Manrope',sans-serif;font-weight:800;font-size:.95rem}
+.step h4{font-size:1.1rem;margin-bottom:.45rem}
+.step p{color:var(--mute);font-size:.95rem}
+
+/* ── forma ────────────────────────────────────────────────── */
+.formbox{border:1px solid var(--line);border-radius:var(--r);background:var(--paper);padding:2rem 1.8rem}
+@media (max-width:560px){ .formbox{padding:1.5rem 1.15rem} }
+.form{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media (max-width:660px){ .form{grid-template-columns:1fr} }
+.field{display:flex;flex-direction:column;gap:.4rem}
+.field--full{grid-column:1/-1}
+.field label{font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.field input,.field select,.field textarea{
+  font:inherit;font-size:1rem;padding:.8rem 1rem;border:1px solid var(--line-2);
+  border-radius:var(--r);background:var(--paper);color:var(--ink);width:100%;
+  transition:border-color .3s, box-shadow .3s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{
+  outline:none;border-color:var(--teal);box-shadow:0 0 0 3px var(--teal-soft)}
+.field textarea{resize:vertical;min-height:100px}
+.field select{appearance:none;
+  background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23565A73' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 1rem center;background-size:12px;padding-right:2.5rem}
+.hp{position:absolute;left:-9999px;opacity:0;height:0;width:0}
+.formfoot{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:1.4rem;flex-wrap:wrap}
+.formnote{font-size:.82rem;color:var(--faint);max-width:40ch}
+.okmsg{
+  display:none;align-items:flex-start;gap:.85rem;padding:1.15rem 1.3rem;border-radius:var(--r);
+  background:var(--teal-soft);color:#123F3D;margin-top:1.3rem;font-size:.94rem;line-height:1.55;
+}
+.okmsg.on{display:flex}
+.okmsg svg{width:20px;height:20px;flex:none;margin-top:.15rem;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+
+/* ── ziedojumi / rekvizīti ────────────────────────────────── */
+.req{display:grid;gap:0;border-top:1px solid var(--line)}
+.req div{display:grid;grid-template-columns:auto 1fr;gap:1.4rem;padding:.95rem 0;border-bottom:1px solid var(--line);align-items:baseline}
+.req dt{font-size:.74rem;letter-spacing:.11em;text-transform:uppercase;color:var(--faint);font-weight:600;min-width:120px}
+.req dd{margin:0;font-size:.98rem;font-weight:500;word-break:break-word}
+
+/* ── dokumenti ────────────────────────────────────────────── */
+.docs{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+@media (max-width:820px){ .docs{grid-template-columns:1fr} }
+.doc{
+  display:flex;align-items:center;gap:.95rem;padding:1.15rem 1.3rem;text-decoration:none;
+  border:1px solid var(--line);border-radius:var(--r);background:var(--paper);
+  transition:border-color .3s, transform .3s var(--ease);
+}
+.doc:hover{border-color:var(--ink);transform:translateY(-2px)}
+.doc svg{width:20px;height:20px;flex:none;fill:none;stroke:var(--gold-2);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.doc b{display:block;font-weight:600;font-size:.98rem}
+.doc span{display:block;font-size:.8rem;color:var(--faint)}
+
+/* ── kontakti ─────────────────────────────────────────────── */
+.crow{display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;padding:.95rem 0;border-bottom:1px solid var(--line)}
+.crow__ic{width:38px;height:38px;border-radius:50%;background:var(--paper-3);display:grid;place-items:center;flex:none}
+.crow__ic svg{width:17px;height:17px;fill:none;stroke:var(--teal);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.crow__t span{display:block;font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;color:var(--faint);margin-bottom:.16rem;font-weight:600}
+.crow__t a,.crow__t b{font-size:1.03rem;font-weight:500;text-decoration:none}
+.crow__t a{border-bottom:1px solid var(--line-2);transition:border-color .3s}
+.crow__t a:hover{border-color:var(--teal)}
+
+/* ── kājene ───────────────────────────────────────────────── */
+.foot{padding:2.6rem 0;border-top:1px solid var(--line);background:var(--paper-2)}
+.foot__in{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:var(--mute)}
+.foot__in a{color:var(--gold-2)}
+
+html.no-anim [data-rv]{opacity:1 !important;transform:none !important;filter:none !important}
+
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--paper);padding:.7rem 1.1rem;z-index:200}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:2px}
+html[data-contrast="high"] :focus-visible{outline-color:#000}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main" data-i18n="skip">Pāriet uz saturu</a>
+
+<div class="demobar">
+  <span class="dot"></span>
+  <span data-i18n-html="demobar">Melnraksts — <b>rast studija</b> — nav publicēts</span>
+</div>
+<div class="progress" id="progress"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="logo" href="#top">
+      <svg viewBox="0 0 44 44" aria-hidden="true">
+        <circle class="mark-ring" cx="22" cy="22" r="19" />
+        <circle class="mark-fig" cx="22" cy="12.5" r="3.1" />
+        <path class="mark-fig" d="M13.5 21.5h17M22 15.6v10.4M22 26l-5 8M22 26l5 8" />
+      </svg>
+      <span class="logo__t">
+        <span class="logo__n">Ilgas</span>
+        <span class="logo__r" data-i18n="logo_sub">Biedrība · Daugavpils</span>
+      </span>
+    </a>
+
+    <nav class="nav__links" aria-label="Galvenā">
+      <a href="#par-mums" data-i18n="nav1">Par mums</a>
+      <a href="#ko-daram" data-i18n="nav2">Ko darām</a>
+      <a href="#nodarbinatiba" data-i18n="nav3">Nodarbinātība</a>
+      <a href="#vesture" data-i18n="nav4">Vēsture</a>
+      <a href="#biedriem" data-i18n="nav5">Kļūt par biedru</a>
+      <a href="#kontakti" data-i18n="nav6">Kontakti</a>
+    </nav>
+
+    <div class="nav__right">
+      <button class="a11ybtn" id="a11yBtn" type="button" aria-expanded="false" aria-controls="a11y">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="3.4" r="1.9"/><path d="M3 7h14M10 7v5M10 12l-3.5 5.5M10 12l3.5 5.5"/></svg>
+        <span class="a11ybtn__lb" data-i18n="a11y_btn">Pieejamība</span>
+      </button>
+      <div class="lang" id="lang" role="group" aria-label="Valoda">
+        <span class="lang__pill" id="langPill"></span>
+        <button type="button" data-lang="lv" aria-pressed="true">LV</button>
+        <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+      </div>
+      <a class="btn btn--gold btn--sm" href="#biedriem" data-i18n="cta_join">Kļūt par biedru</a>
+      <button class="menubtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobmenu" aria-label="Izvēlne">
+        <svg class="b" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg>
+        <svg class="x" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobmenu" id="mobmenu" aria-label="Izvēlne">
+  <div class="wrap">
+    <a href="#par-mums" data-i18n="nav1">Par mums</a>
+    <a href="#ko-daram" data-i18n="nav2">Ko darām</a>
+    <a href="#nodarbinatiba" data-i18n="nav3">Nodarbinātība</a>
+    <a href="#vesture" data-i18n="nav4">Vēsture</a>
+    <a href="#biedriem" data-i18n="nav5">Kļūt par biedru</a>
+    <a href="#atbalstit" data-i18n="nav7">Atbalstīt</a>
+    <a href="#kontakti" data-i18n="nav6">Kontakti</a>
+    <a class="btn btn--gold" href="#biedriem" data-i18n="cta_join">Kļūt par biedru</a>
+  </div>
+</nav>
+
+<!-- ═══════════════ PIEEJAMĪBAS PANELIS ═══════════════ -->
+<div class="a11y" id="a11y" role="dialog" aria-modal="false" aria-labelledby="a11yH">
+  <h3 id="a11yH" data-i18n="a11y_h">Pieejamības iestatījumi</h3>
+  <p class="a11y__s" data-i18n="a11y_s">Izvēle saglabājas šajā pārlūkā.</p>
+
+  <div class="a11y__g">
+    <span class="a11y__lb" data-i18n="a11y_fs">Burtu lielums</span>
+    <div class="a11y__row" id="fsRow">
+      <button type="button" class="s1" data-fs="1" aria-pressed="true">A</button>
+      <button type="button" class="s2" data-fs="1.15" aria-pressed="false">A</button>
+      <button type="button" class="s3" data-fs="1.32" aria-pressed="false">A</button>
+    </div>
+  </div>
+
+  <div class="a11y__g">
+    <span class="a11y__lb" data-i18n="a11y_ct">Kontrasts</span>
+    <div class="a11y__row" id="ctRow">
+      <button type="button" data-ct="" aria-pressed="true" data-i18n="a11y_ct1">Parasts</button>
+      <button type="button" data-ct="high" aria-pressed="false" data-i18n="a11y_ct2">Augsts</button>
+    </div>
+  </div>
+
+  <div class="a11y__g">
+    <span class="a11y__lb" data-i18n="a11y_mo">Kustība</span>
+    <div class="a11y__row" id="moRow">
+      <button type="button" data-mo="" aria-pressed="true" data-i18n="a11y_mo1">Ieslēgta</button>
+      <button type="button" data-mo="off" aria-pressed="false" data-i18n="a11y_mo2">Izslēgta</button>
+    </div>
+  </div>
+
+  <button type="button" class="a11y__reset" id="a11yReset" data-i18n="a11y_reset">Atjaunot noklusējumu</button>
+</div>
+
+<main id="main">
+<a id="top"></a>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section class="hero">
+  <div class="wrap hero__in">
+    <span class="eyebrow" id="eyebrow" data-i18n="hero_eyebrow">Daugavpils · kopš 2002. gada</span>
+    <h1 id="heroTitle">Kopā mēs tiekam tur, kur vienatnē netiktu.</h1>
+    <p class="hero__lead" data-i18n="hero_lead">Biedrība “Ilgas” apvieno Daugavpils un apkārtnes cilvēkus ar kustību traucējumiem. Palīdzam atrast darbu, rīkojam pasākumus un ekskursijas un aizstāvam biedru intereses.</p>
+    <div class="hero__cta">
+      <a class="btn btn--fill" href="#biedriem">
+        <span data-i18n="hero_cta1">Kļūt par biedru</span>
+        <svg class="btn__ar" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+      </a>
+      <a class="btn btn--line" href="#atbalstit" data-i18n="hero_cta2">Atbalstīt biedrību</a>
+    </div>
+
+    <div class="official">
+      <span data-i18n-html="off1">Reģ. nr. <b>40008071196</b></span>
+      <span class="official__sep"></span>
+      <span data-i18n-html="off2">Dibināta <b>22.11.2002.</b></span>
+      <span class="official__sep"></span>
+      <span data-i18n-html="off3"><b>Sabiedriskā labuma</b> organizācija</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ SKAITĻI ═══════════════ -->
+<section class="sec sec--alt" style="padding-block:3.4rem">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat" data-rv>
+        <div class="stat__n" data-count="74">74</div>
+        <div class="stat__l" data-i18n="st1">biedri</div>
+      </div>
+      <div class="stat" data-rv>
+        <div class="stat__n" data-count="24">24</div>
+        <div class="stat__l" data-i18n="st2">gadi darba</div>
+      </div>
+      <div class="stat" data-rv>
+        <div class="stat__n" data-count="11">11</div>
+        <div class="stat__l" data-i18n="st3">darbinieki</div>
+      </div>
+      <div class="stat" data-rv>
+        <div class="stat__n" data-count="2006">2006</div>
+        <div class="stat__l" data-i18n="st4">savas telpas kopš</div>
+      </div>
+    </div>
+    <p style="font-size:.82rem;color:var(--faint);margin-top:1.1rem" class="ph" data-i18n="st_note">Skaitļi no publiski pieejamajiem datiem par 2021. gadu — pirms publicēšanas jāatjauno.</p>
+  </div>
+</section>
+
+<!-- ═══════════════ PAR MUMS ═══════════════ -->
+<section class="sec" id="par-mums">
+  <div class="wrap">
+    <div class="sec__head" data-rv>
+      <span class="eyebrow" data-i18n="ab_eyebrow">Par mums</span>
+      <h2 data-i18n="ab_h">Biedrība, kas sākās ar vienu vienkāršu vajadzību</h2>
+      <p class="sec__lead" data-i18n="ab_lead">Biedrību nodibinājām 2002. gadā, lai Daugavpils un rajona cilvēki ar kustību traucējumiem varētu kopā risināt jautājumus, kurus katram atsevišķi atrisināt neizdodas. 2006. gadā ieguvām savas telpas — tad mūs bija 57.</p>
+    </div>
+
+    <div class="goals" data-rv>
+      <div class="goal"><span class="goal__n">01</span><p data-i18n="g1">Veicinām cilvēku ar kustību traucējumiem rehabilitāciju un iekļaušanos sabiedrībā.</p></div>
+      <div class="goal"><span class="goal__n">02</span><p data-i18n="g2">Aizstāvam biedru tiesības un intereses valsts un pašvaldības iestādēs.</p></div>
+      <div class="goal"><span class="goal__n">03</span><p data-i18n="g3">Palīdzam atrast un noturēt darbu — gan ar apmācībām, gan ar darbavietām pašā biedrībā.</p></div>
+      <div class="goal"><span class="goal__n">04</span><p data-i18n="g4">Sniedzam morālu un materiālu atbalstu biedriem un viņu ģimenēm.</p></div>
+      <div class="goal"><span class="goal__n">05</span><p data-i18n="g5">Rīkojam kursus, lekcijas, seminārus un tikšanās ar interesantiem cilvēkiem.</p></div>
+      <div class="goal"><span class="goal__n">06</span><p data-i18n="g6">Sadarbojamies ar Daugavpils pašvaldību un citām sabiedriskajām organizācijām.</p></div>
+      <div class="goal"><span class="goal__n">07</span><p data-i18n="g7">Veidojam sadarbību ar invaliditātes biedrībām citās Latvijas pilsētās.</p></div>
+      <div class="goal"><span class="goal__n">08</span><p data-i18n="g8">Uzturam kontaktus ar līdzīgām organizācijām citās Eiropas valstīs.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ KO DARĀM ═══════════════ -->
+<section class="sec sec--alt" id="ko-daram">
+  <div class="wrap">
+    <div class="sec__head" data-rv>
+      <span class="eyebrow" data-i18n="do_eyebrow">Ko darām</span>
+      <h2 data-i18n="do_h">Darbs, kopā būšana un iespēja izbraukt no mājām</h2>
+      <p class="sec__lead" data-i18n="do_lead">Biedrības ikdiena nav sanāksmes. Tā ir darbnīca, autobuss uz ekskursiju un zāle, kurā decembrī satiekas visi.</p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <div class="card__ic"><svg viewBox="0 0 24 24"><rect x="2.5" y="7" width="19" height="13" rx="2"/><path d="M8.5 7V5a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v2"/><path d="M2.5 12.5h19"/></svg></div>
+        <h3 data-i18n="c1_h">Nodarbinātība</h3>
+        <p data-i18n="c1_p">Biedrībā ir reālas darbavietas. Floristikas darbnīcā gatavotos izstrādājumus pārdodam tirdzniecības vietā “Dittona nams”.</p>
+      </div>
+      <div class="card">
+        <div class="card__ic"><svg viewBox="0 0 24 24"><path d="M3 17V8.5L12 4l9 4.5V17"/><path d="M3 17h18"/><circle cx="7" cy="19.5" r="1.8"/><circle cx="17" cy="19.5" r="1.8"/></svg></div>
+        <h3 data-i18n="c2_h">Ekskursijas</h3>
+        <p data-i18n="c2_p">Braucam uz muzejiem, pilīm un amatnieku saimniecībām. Esam bijuši Lietuvā, Rēzeknes pusē, Aglonā un Eiropas Parlamentā Briselē.</p>
+      </div>
+      <div class="card">
+        <div class="card__ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="9" cy="9.5" r="1.1"/><circle cx="14.5" cy="9" r="1.1"/><circle cx="12.5" cy="14" r="1.1"/></svg></div>
+        <h3 data-i18n="c3_h">Sports un spēles</h3>
+        <p data-i18n="c3_p">Boulinga turnīri un sacensības kopā ar citām biedrībām. Svarīgs ir azarts, ne rezultāts.</p>
+      </div>
+      <div class="card">
+        <div class="card__ic"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg></div>
+        <h3 data-i18n="c4_h">3. decembris</h3>
+        <p data-i18n="c4_p">Katru gadu atzīmējam Starptautisko cilvēku ar invaliditāti dienu — ar koncertu, apbalvojumiem un kopīgu galdu.</p>
+      </div>
+      <div class="card">
+        <div class="card__ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5M16 4v5"/></svg></div>
+        <h3 data-i18n="c5_h">Skatlogu konkursi</h3>
+        <p data-i18n="c5_p">Piedalāmies pilsētas skatlogu noformēšanas konkursos. 2016. gadā ieguvām 1. vietu, 2020./2021. gada Ziemassvētkos — uzvaru.</p>
+      </div>
+      <div class="card">
+        <div class="card__ic"><svg viewBox="0 0 24 24"><path d="M4 19V6a2 2 0 0 1 2-2h9l5 5v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M14 4v6h6M8 14h8M8 17.5h5"/></svg></div>
+        <h3 data-i18n="c6_h">Kursi un lekcijas</h3>
+        <p data-i18n="c6_p">Rīkojam apmācības, seminārus un tikšanās, kas palīdz biedriem justies drošāk ikdienā un darbā.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ NODARBINĀTĪBA ═══════════════ -->
+<section class="sec sec--ink" id="nodarbinatiba">
+  <div class="wrap">
+    <div class="spot">
+      <div data-rv>
+        <span class="eyebrow" data-i18n="emp_eyebrow">Nodarbinātība</span>
+        <h2 style="color:var(--paper);font-size:clamp(1.75rem,3.6vw,2.5rem);margin-bottom:1rem" data-i18n="emp_h">Darbs ir labākā rehabilitācija</h2>
+        <p class="sec__lead" style="margin-bottom:1.5rem" data-i18n="emp_p1">Cilvēkam ar kustību traucējumiem darba atrašana nav prasmju jautājums. Tas ir jautājums par to, vai kāds vispār piedāvā mēģināt.</p>
+        <p class="sec__lead" data-i18n="emp_p2">Tāpēc biedrība pati ir darba devējs. Floristikas darbnīcā top izstrādājumi, kurus pārdodam tirdzniecības vietā “Dittona nams”. Cilvēks saņem algu, prasmes un iemeslu no rīta celties.</p>
+      </div>
+
+      <div class="award" data-rv>
+        <div class="award__t">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="12" r="8"/><path d="M11 19 8 29l8-4 8 4-3-10"/></svg>
+          <b data-i18n="award_t">“Nodarbinātības veicinātājs” 2020</b>
+        </div>
+        <p data-i18n="award_p">Invalīdu un viņu draugu apvienība “Apeirons” piešķīra biedrībai “Ilgas” gada balvu par cilvēku ar invaliditāti iesaistīšanu darba tirgū.</p>
+        <span class="award__src" data-i18n="award_src">Apeirons · 2020. gada virtuālā gada balva</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ VĒSTURE ═══════════════ -->
+<section class="sec" id="vesture">
+  <div class="wrap">
+    <div class="split">
+      <div data-rv>
+        <span class="eyebrow" data-i18n="tl_eyebrow">Vēsture</span>
+        <h2 style="font-size:clamp(1.75rem,3.6vw,2.5rem);margin-bottom:1rem" data-i18n="tl_h">Divdesmit gadi pa gabaliņam</h2>
+        <p class="sec__lead" data-i18n="tl_lead">Neviens no šiem notikumiem atsevišķi nav liels. Kopā tie ir biedrības dzīve.</p>
+        <div class="phbox" style="margin-top:1.8rem">
+          <span class="phtag" data-i18n="ph_photos">Šeit ievietosim foto</span>
+          <p style="font-size:.93rem;color:var(--ink-2)" data-i18n="tl_ph">Katram notikumam pievienosim bildes no biedrības arhīva. Atsūtiet, kas ir — pārējo sakārtosim mēs.</p>
+        </div>
+      </div>
+
+      <div class="tl" data-rv id="timeline">
+        <span class="tl__l" id="tlLine"></span>
+        <div class="tli"><div class="tli__y">2002</div><h4 data-i18n="y1_h">Biedrība dibināta</h4><p data-i18n="y1_p">22. novembrī Daugavpilī reģistrējam biedrību “Ilgas”.</p></div>
+        <div class="tli"><div class="tli__y">2006</div><h4 data-i18n="y2_h">Savas telpas</h4><p data-i18n="y2_p">Iegūstam pastāvīgas telpas. Tobrīd biedrībā ir 57 biedri.</p></div>
+        <div class="tli"><div class="tli__y">2016</div><h4 data-i18n="y3_h">Pirmā vieta un brauciens uz Lietuvu</h4><p data-i18n="y3_p">1. vieta pilsētas skatlogu konkursā, ekskursija uz Lietuvu.</p></div>
+        <div class="tli"><div class="tli__y">2019</div><h4 data-i18n="y4_h">Eiropas Parlaments</h4><p data-i18n="y4_p">Biedri dodas uz Briseli un apmeklē Eiropas Parlamentu.</p></div>
+        <div class="tli"><div class="tli__y">2020</div><h4 data-i18n="y5_h">“Apeirona” gada balva</h4><p data-i18n="y5_p">Saņemam atzinību kategorijā “Nodarbinātības veicinātājs”.</p></div>
+        <div class="tli"><div class="tli__y">2021</div><h4 data-i18n="y6_h">Ziemassvētku uzvara un ekskursijas</h4><p data-i18n="y6_p">Uzvara skatlogu konkursā “Ziemassvētki 2020/2021”, braucieni uz Rēzeknes pusi un Aglonu.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ KĻŪT PAR BIEDRU ═══════════════ -->
+<section class="sec sec--alt" id="biedriem">
+  <div class="wrap">
+    <div class="sec__head" data-rv>
+      <span class="eyebrow" data-i18n="jn_eyebrow">Kļūt par biedru</span>
+      <h2 data-i18n="jn_h">Pievienoties var jebkurš</h2>
+      <p class="sec__lead" data-i18n="jn_lead">Nav jābūt no Daugavpils centra un nav jāzina, ko tieši Jūs gribat darīt. Pietiek ar to, ka gribat būt kopā ar citiem.</p>
+    </div>
+
+    <div class="steps" style="margin-bottom:3rem" data-rv>
+      <div class="step"><h4 data-i18n="jn1_h">Piesakieties</h4><p data-i18n="jn1_p">Aizpildiet formu vai piezvaniet. Jautājumu nav daudz.</p></div>
+      <div class="step"><h4 data-i18n="jn2_h">Sazināmies</h4><p data-i18n="jn2_p">Piezvanām un pastāstām, kas notiek tuvākajā laikā.</p></div>
+      <div class="step"><h4 data-i18n="jn3_h">Atnākat ciemos</h4><p data-i18n="jn3_p">Atnākat uz Vienības ielu 4, iepazīstaties ar pārējiem un izlemjat pats.</p></div>
+    </div>
+
+    <div class="formbox" data-rv>
+      <div class="form">
+        <div class="field">
+          <label for="jName" data-i18n="f_name">Vārds, uzvārds</label>
+          <input id="jName" type="text" autocomplete="name" data-i18n-attr="placeholder:f_name_ph" placeholder="Jūsu vārds" />
+        </div>
+        <div class="field">
+          <label for="jTel" data-i18n="f_tel">Tālrunis</label>
+          <input id="jTel" type="tel" autocomplete="tel" placeholder="+371 " />
+        </div>
+        <div class="field">
+          <label for="jMail" data-i18n="f_mail">E-pasts</label>
+          <input id="jMail" type="email" autocomplete="email" data-i18n-attr="placeholder:f_mail_ph" placeholder="Nav obligāts" />
+        </div>
+        <div class="field">
+          <label for="jHow" data-i18n="f_how">Kā ērtāk sazināties</label>
+          <select id="jHow">
+            <option data-i18n="f_how1">Zvanot</option>
+            <option data-i18n="f_how2">Rakstot e-pastu</option>
+            <option data-i18n="f_how3">Ar īsziņu</option>
+          </select>
+        </div>
+        <div class="field field--full">
+          <label for="jMsg" data-i18n="f_msg">Kas Jūs interesē</label>
+          <textarea id="jMsg" data-i18n-attr="placeholder:f_msg_ph" placeholder="Piemēram: darbs, pasākumi, ekskursijas. Nav obligāti."></textarea>
+        </div>
+        <label class="hp"><input type="checkbox" id="botcheck" tabindex="-1" autocomplete="off" /> Neaizpildīt</label>
+      </div>
+
+      <div class="formfoot">
+        <p class="formnote" id="jNote" data-i18n="f_note">Datus izmantojam tikai tāpēc, lai ar Jums sazinātos.</p>
+        <button class="btn btn--fill" id="jSend" type="button">
+          <span data-i18n="f_send">Nosūtīt pieteikumu</span>
+          <svg class="btn__ar" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+        </button>
+      </div>
+
+      <div class="okmsg" id="jOk" role="status">
+        <svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg>
+        <span data-i18n="f_ok">Paldies! Pieteikums saņemts, sazināsimies tuvākajās dienās. Šis ir melnraksts — īstu pieteikumu nekas nenosūtīja.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ ATBALSTĪT ═══════════════ -->
+<section class="sec" id="atbalstit">
+  <div class="wrap">
+    <div class="split">
+      <div data-rv>
+        <span class="eyebrow" data-i18n="sp_eyebrow">Atbalstīt</span>
+        <h2 style="font-size:clamp(1.75rem,3.6vw,2.5rem);margin-bottom:1rem" data-i18n="sp_h">Kā biedrību var atbalstīt</h2>
+        <p class="sec__lead" style="margin-bottom:1.3rem" data-i18n="sp_p1">Biedrībai ir sabiedriskā labuma organizācijas statuss. Tas nozīmē, ka uzņēmumi par ziedojumu var saņemt nodokļu atvieglojumu.</p>
+        <p class="sec__lead" data-i18n="sp_p2">Palīdzēt var arī bez naudas: ar transportu ekskursijai, telpām pasākumam vai materiāliem darbnīcai.</p>
+      </div>
+
+      <div data-rv>
+        <div class="phbox">
+          <span class="phtag" data-i18n="ph_bank">Rekvizītus apstiprina biedrība</span>
+          <dl class="req">
+            <div><dt data-i18n="r1">Nosaukums</dt><dd>Invalīdu ar kustību traucējumiem biedrība “Ilgas”</dd></div>
+            <div><dt data-i18n="r2">Reģ. nr.</dt><dd>40008071196</dd></div>
+            <div><dt data-i18n="r3">Juridiskā adrese</dt><dd>Vienības iela 4–25, Daugavpils, LV-5401</dd></div>
+            <div><dt data-i18n="r4">Banka</dt><dd class="ph" data-i18n="r4v">Aizpildāms</dd></div>
+            <div><dt data-i18n="r5">Konts</dt><dd class="ph" data-i18n="r5v">Aizpildāms</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:3rem" data-rv>
+      <h3 style="font-size:1.2rem;margin-bottom:1.1rem" data-i18n="doc_h">Dokumenti</h3>
+      <div class="docs">
+        <a class="doc" href="#" onclick="return false">
+          <svg viewBox="0 0 24 24"><path d="M5 20V4a1 1 0 0 1 1-1h8l5 5v12a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1Z"/><path d="M14 3v6h5"/></svg>
+          <span><b data-i18n="doc1">Statūti</b><span class="ph" data-i18n="doc_soon">Pievienojams</span></span>
+        </a>
+        <a class="doc" href="#" onclick="return false">
+          <svg viewBox="0 0 24 24"><path d="M5 20V4a1 1 0 0 1 1-1h8l5 5v12a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1Z"/><path d="M14 3v6h5"/></svg>
+          <span><b data-i18n="doc2">Gada pārskats</b><span class="ph" data-i18n="doc_soon">Pievienojams</span></span>
+        </a>
+        <a class="doc" href="#" onclick="return false">
+          <svg viewBox="0 0 24 24"><path d="M5 20V4a1 1 0 0 1 1-1h8l5 5v12a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1Z"/><path d="M14 3v6h5"/></svg>
+          <span><b data-i18n="doc3">SLO lēmums</b><span class="ph" data-i18n="doc_soon">Pievienojams</span></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ KONTAKTI ═══════════════ -->
+<section class="sec sec--alt" id="kontakti">
+  <div class="wrap">
+    <div class="split">
+      <div data-rv>
+        <span class="eyebrow" data-i18n="cn_eyebrow">Kontakti</span>
+        <h2 style="font-size:clamp(1.75rem,3.6vw,2.5rem);margin-bottom:1rem" data-i18n="cn_h">Atnāciet vai piezvaniet</h2>
+        <p class="sec__lead" data-i18n="cn_lead">Vislabāk ir atnākt uz vietas. Ja tas ir grūti, piezvaniet — atbildēsim uz visiem jautājumiem.</p>
+      </div>
+
+      <div data-rv>
+        <div class="crow">
+          <span class="crow__ic"><svg viewBox="0 0 20 20"><path d="M10 18s6-5.3 6-10a6 6 0 0 0-12 0c0 4.7 6 10 6 10Z"/><circle cx="10" cy="8" r="2.2"/></svg></span>
+          <span class="crow__t"><span data-i18n="cn_adr">Adrese</span><b>Vienības iela 4–25, Daugavpils, LV-5401</b></span>
+        </div>
+        <div class="crow">
+          <span class="crow__ic"><svg viewBox="0 0 20 20"><path d="M5 2.5h3l1.5 4-2 1.5a11 11 0 0 0 4.5 4.5l1.5-2 4 1.5v3a1.5 1.5 0 0 1-1.6 1.5C8.6 16 4 11.4 3.5 4.1A1.5 1.5 0 0 1 5 2.5Z"/></svg></span>
+          <span class="crow__t"><span data-i18n="cn_tel">Tālrunis</span><a href="tel:+37122830034">+371 22830034</a></span>
+        </div>
+        <div class="crow">
+          <span class="crow__ic"><svg viewBox="0 0 20 20"><rect x="2" y="4" width="16" height="12" rx="2"/><path d="m3 6 7 5 7-5"/></svg></span>
+          <span class="crow__t"><span data-i18n="cn_mail">E-pasts</span><b class="ph" data-i18n="cn_mail_v">Aizpildāms</b></span>
+        </div>
+        <div class="crow">
+          <span class="crow__ic"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.5"/><path d="M10 5.5V10l3 2"/></svg></span>
+          <span class="crow__t"><span data-i18n="cn_hrs">Darba laiks</span><b class="ph" data-i18n="cn_hrs_v">Aizpildāms</b></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span data-i18n-html="foot_l">© <span id="yr">2026</span> Invalīdu ar kustību traucējumiem biedrība “Ilgas”</span>
+    <span data-i18n-html="foot_by">Lapas melnrakstu sagatavojusi <a href="https://www.raststudio.lv" target="_blank" rel="noopener">rast studija</a></span>
+  </div>
+</footer>
+
+<!-- ════════════════════════════════════════════════════════════
+     anime.js v4 · Motion (motion.dev). Ja CDN krīt, lapa strādā.
+     Pieejamības panelis darbojas ar tīru CSS un JS bez animācijām,
+     tāpēc tas paliek lietojams jebkurā gadījumā.
+     ════════════════════════════════════════════════════════════ -->
+<script type="module">
+let animate, stagger, svg, utils, mAnimate, scroll, inView;
+try {
+  ({ animate, stagger, svg, utils } = await import('https://cdn.jsdelivr.net/npm/animejs@4/+esm'));
+  ({ animate: mAnimate, scroll, inView } = await import('https://cdn.jsdelivr.net/npm/motion@12/+esm'));
+  window.__animReady = true;
+} catch (e) {
+  document.documentElement.classList.add('no-anim');
+}
+const hasAnim = !!window.__animReady;
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches
+  || document.documentElement.dataset.motion === 'off';
+const soft = !hasAnim || reduced;
+
+/* ══════════════════════════════════════════════════════════
+   1. VĀRDNĪCA — LV / RU
+   ══════════════════════════════════════════════════════════ */
+const I18N = {
+lv: {
+  skip:'Pāriet uz saturu',
+  demobar:'Melnraksts — <b>rast studija</b> — nav publicēts',
+  logo_sub:'Biedrība · Daugavpils',
+  nav1:'Par mums', nav2:'Ko darām', nav3:'Nodarbinātība', nav4:'Vēsture', nav5:'Kļūt par biedru', nav6:'Kontakti', nav7:'Atbalstīt',
+  cta_join:'Kļūt par biedru',
+  a11y_btn:'Pieejamība',
+  a11y_h:'Pieejamības iestatījumi',
+  a11y_s:'Izvēle saglabājas šajā pārlūkā.',
+  a11y_fs:'Burtu lielums', a11y_ct:'Kontrasts', a11y_mo:'Kustība',
+  a11y_ct1:'Parasts', a11y_ct2:'Augsts',
+  a11y_mo1:'Ieslēgta', a11y_mo2:'Izslēgta',
+  a11y_reset:'Atjaunot noklusējumu',
+
+  hero_eyebrow:'Daugavpils · kopš 2002. gada',
+  hero_title:'Kopā mēs tiekam tur, kur vienatnē netiktu.', heroEmph:3,
+  hero_lead:'Biedrība “Ilgas” apvieno Daugavpils un apkārtnes cilvēkus ar kustību traucējumiem. Palīdzam atrast darbu, rīkojam pasākumus un ekskursijas un aizstāvam biedru intereses.',
+  hero_cta1:'Kļūt par biedru', hero_cta2:'Atbalstīt biedrību',
+  off1:'Reģ. nr. <b>40008071196</b>',
+  off2:'Dibināta <b>22.11.2002.</b>',
+  off3:'<b>Sabiedriskā labuma</b> organizācija',
+
+  st1:'biedri', st2:'gadi darba', st3:'darbinieki', st4:'savas telpas kopš',
+  st_note:'Skaitļi no publiski pieejamajiem datiem par 2021. gadu — pirms publicēšanas jāatjauno.',
+
+  ab_eyebrow:'Par mums',
+  ab_h:'Biedrība, kas sākās ar vienu vienkāršu vajadzību',
+  ab_lead:'Biedrību nodibinājām 2002. gadā, lai Daugavpils un rajona cilvēki ar kustību traucējumiem varētu kopā risināt jautājumus, kurus katram atsevišķi atrisināt neizdodas. 2006. gadā ieguvām savas telpas — tad mūs bija 57.',
+  g1:'Veicinām cilvēku ar kustību traucējumiem rehabilitāciju un iekļaušanos sabiedrībā.',
+  g2:'Aizstāvam biedru tiesības un intereses valsts un pašvaldības iestādēs.',
+  g3:'Palīdzam atrast un noturēt darbu — gan ar apmācībām, gan ar darbavietām pašā biedrībā.',
+  g4:'Sniedzam morālu un materiālu atbalstu biedriem un viņu ģimenēm.',
+  g5:'Rīkojam kursus, lekcijas, seminārus un tikšanās ar interesantiem cilvēkiem.',
+  g6:'Sadarbojamies ar Daugavpils pašvaldību un citām sabiedriskajām organizācijām.',
+  g7:'Veidojam sadarbību ar invaliditātes biedrībām citās Latvijas pilsētās.',
+  g8:'Uzturam kontaktus ar līdzīgām organizācijām citās Eiropas valstīs.',
+
+  do_eyebrow:'Ko darām',
+  do_h:'Darbs, kopā būšana un iespēja izbraukt no mājām',
+  do_lead:'Biedrības ikdiena nav sanāksmes. Tā ir darbnīca, autobuss uz ekskursiju un zāle, kurā decembrī satiekas visi.',
+  c1_h:'Nodarbinātība', c1_p:'Biedrībā ir reālas darbavietas. Floristikas darbnīcā gatavotos izstrādājumus pārdodam tirdzniecības vietā “Dittona nams”.',
+  c2_h:'Ekskursijas', c2_p:'Braucam uz muzejiem, pilīm un amatnieku saimniecībām. Esam bijuši Lietuvā, Rēzeknes pusē, Aglonā un Eiropas Parlamentā Briselē.',
+  c3_h:'Sports un spēles', c3_p:'Boulinga turnīri un sacensības kopā ar citām biedrībām. Svarīgs ir azarts, ne rezultāts.',
+  c4_h:'3. decembris', c4_p:'Katru gadu atzīmējam Starptautisko cilvēku ar invaliditāti dienu — ar koncertu, apbalvojumiem un kopīgu galdu.',
+  c5_h:'Skatlogu konkursi', c5_p:'Piedalāmies pilsētas skatlogu noformēšanas konkursos. 2016. gadā ieguvām 1. vietu, 2020./2021. gada Ziemassvētkos — uzvaru.',
+  c6_h:'Kursi un lekcijas', c6_p:'Rīkojam apmācības, seminārus un tikšanās, kas palīdz biedriem justies drošāk ikdienā un darbā.',
+
+  emp_eyebrow:'Nodarbinātība',
+  emp_h:'Darbs ir labākā rehabilitācija',
+  emp_p1:'Cilvēkam ar kustību traucējumiem darba atrašana nav prasmju jautājums. Tas ir jautājums par to, vai kāds vispār piedāvā mēģināt.',
+  emp_p2:'Tāpēc biedrība pati ir darba devējs. Floristikas darbnīcā top izstrādājumi, kurus pārdodam tirdzniecības vietā “Dittona nams”. Cilvēks saņem algu, prasmes un iemeslu no rīta celties.',
+  award_t:'“Nodarbinātības veicinātājs” 2020',
+  award_p:'Invalīdu un viņu draugu apvienība “Apeirons” piešķīra biedrībai “Ilgas” gada balvu par cilvēku ar invaliditāti iesaistīšanu darba tirgū.',
+  award_src:'Apeirons · 2020. gada virtuālā gada balva',
+
+  tl_eyebrow:'Vēsture', tl_h:'Divdesmit gadi pa gabaliņam',
+  tl_lead:'Neviens no šiem notikumiem atsevišķi nav liels. Kopā tie ir biedrības dzīve.',
+  ph_photos:'Šeit ievietosim foto',
+  tl_ph:'Katram notikumam pievienosim bildes no biedrības arhīva. Atsūtiet, kas ir — pārējo sakārtosim mēs.',
+  y1_h:'Biedrība dibināta', y1_p:'22. novembrī Daugavpilī reģistrējam biedrību “Ilgas”.',
+  y2_h:'Savas telpas', y2_p:'Iegūstam pastāvīgas telpas. Tobrīd biedrībā ir 57 biedri.',
+  y3_h:'Pirmā vieta un brauciens uz Lietuvu', y3_p:'1. vieta pilsētas skatlogu konkursā, ekskursija uz Lietuvu.',
+  y4_h:'Eiropas Parlaments', y4_p:'Biedri dodas uz Briseli un apmeklē Eiropas Parlamentu.',
+  y5_h:'“Apeirona” gada balva', y5_p:'Saņemam atzinību kategorijā “Nodarbinātības veicinātājs”.',
+  y6_h:'Ziemassvētku uzvara un ekskursijas', y6_p:'Uzvara skatlogu konkursā “Ziemassvētki 2020/2021”, braucieni uz Rēzeknes pusi un Aglonu.',
+
+  jn_eyebrow:'Kļūt par biedru', jn_h:'Pievienoties var jebkurš',
+  jn_lead:'Nav jābūt no Daugavpils centra un nav jāzina, ko tieši Jūs gribat darīt. Pietiek ar to, ka gribat būt kopā ar citiem.',
+  jn1_h:'Piesakieties', jn1_p:'Aizpildiet formu vai piezvaniet. Jautājumu nav daudz.',
+  jn2_h:'Sazināmies', jn2_p:'Piezvanām un pastāstām, kas notiek tuvākajā laikā.',
+  jn3_h:'Atnākat ciemos', jn3_p:'Atnākat uz Vienības ielu 4, iepazīstaties ar pārējiem un izlemjat pats.',
+  f_name:'Vārds, uzvārds', f_name_ph:'Jūsu vārds',
+  f_tel:'Tālrunis', f_mail:'E-pasts', f_mail_ph:'Nav obligāts',
+  f_how:'Kā ērtāk sazināties', f_how1:'Zvanot', f_how2:'Rakstot e-pastu', f_how3:'Ar īsziņu',
+  f_msg:'Kas Jūs interesē', f_msg_ph:'Piemēram: darbs, pasākumi, ekskursijas. Nav obligāti.',
+  f_note:'Datus izmantojam tikai tāpēc, lai ar Jums sazinātos.',
+  f_send:'Nosūtīt pieteikumu', f_sending:'Sūta…',
+  f_ok:'Paldies! Pieteikums saņemts, sazināsimies tuvākajās dienās. Šis ir melnraksts — īstu pieteikumu nekas nenosūtīja.',
+  f_err:'Lūdzu, ierakstiet vārdu un tālruņa numuru.',
+
+  sp_eyebrow:'Atbalstīt', sp_h:'Kā biedrību var atbalstīt',
+  sp_p1:'Biedrībai ir sabiedriskā labuma organizācijas statuss. Tas nozīmē, ka uzņēmumi par ziedojumu var saņemt nodokļu atvieglojumu.',
+  sp_p2:'Palīdzēt var arī bez naudas: ar transportu ekskursijai, telpām pasākumam vai materiāliem darbnīcai.',
+  ph_bank:'Rekvizītus apstiprina biedrība',
+  r1:'Nosaukums', r2:'Reģ. nr.', r3:'Juridiskā adrese', r4:'Banka', r5:'Konts',
+  r4v:'Aizpildāms', r5v:'Aizpildāms',
+  doc_h:'Dokumenti', doc1:'Statūti', doc2:'Gada pārskats', doc3:'SLO lēmums', doc_soon:'Pievienojams',
+
+  cn_eyebrow:'Kontakti', cn_h:'Atnāciet vai piezvaniet',
+  cn_lead:'Vislabāk ir atnākt uz vietas. Ja tas ir grūti, piezvaniet — atbildēsim uz visiem jautājumiem.',
+  cn_adr:'Adrese', cn_tel:'Tālrunis', cn_mail:'E-pasts', cn_mail_v:'Aizpildāms',
+  cn_hrs:'Darba laiks', cn_hrs_v:'Aizpildāms',
+  foot_l:'© <span id="yr">2026</span> Invalīdu ar kustību traucējumiem biedrība “Ilgas”',
+  foot_by:'Lapas melnrakstu sagatavojusi <a href="https://www.raststudio.lv" target="_blank" rel="noopener">rast studija</a>',
+},
+
+ru: {
+  skip:'Перейти к содержанию',
+  demobar:'Черновик — <b>rast studija</b> — не опубликовано',
+  logo_sub:'Общество · Даугавпилс',
+  nav1:'О нас', nav2:'Чем занимаемся', nav3:'Занятость', nav4:'История', nav5:'Стать членом', nav6:'Контакты', nav7:'Поддержать',
+  cta_join:'Стать членом',
+  a11y_btn:'Доступность',
+  a11y_h:'Настройки доступности',
+  a11y_s:'Выбор сохраняется в этом браузере.',
+  a11y_fs:'Размер букв', a11y_ct:'Контраст', a11y_mo:'Движение',
+  a11y_ct1:'Обычный', a11y_ct2:'Высокий',
+  a11y_mo1:'Включено', a11y_mo2:'Выключено',
+  a11y_reset:'Вернуть по умолчанию',
+
+  hero_eyebrow:'Даугавпилс · с 2002 года',
+  hero_title:'Вместе мы доходим туда, куда поодиночке не дошли бы.', heroEmph:3,
+  hero_lead:'Общество «Ilgas» объединяет людей с нарушениями движения из Даугавпилса и окрестностей. Помогаем найти работу, проводим мероприятия и экскурсии, защищаем интересы своих членов.',
+  hero_cta1:'Стать членом', hero_cta2:'Поддержать общество',
+  off1:'Рег. № <b>40008071196</b>',
+  off2:'Основано <b>22.11.2002</b>',
+  off3:'Организация <b>общественной пользы</b>',
+
+  st1:'членов', st2:'года работы', st3:'работников', st4:'своё помещение с',
+  st_note:'Цифры взяты из открытых данных за 2021 год — до публикации их нужно обновить.',
+
+  ab_eyebrow:'О нас',
+  ab_h:'Общество, которое началось с одной простой нужды',
+  ab_lead:'Общество мы основали в 2002 году, чтобы люди с нарушениями движения из Даугавпилса и района могли вместе решать вопросы, которые поодиночке решить не выходит. В 2006 году у нас появилось своё помещение — тогда нас было 57.',
+  g1:'Содействуем реабилитации и включению людей с нарушениями движения в общество.',
+  g2:'Защищаем права и интересы наших членов в государственных и муниципальных учреждениях.',
+  g3:'Помогаем найти и сохранить работу — и обучением, и рабочими местами в самом обществе.',
+  g4:'Оказываем моральную и материальную поддержку членам и их семьям.',
+  g5:'Проводим курсы, лекции, семинары и встречи с интересными людьми.',
+  g6:'Сотрудничаем с Даугавпилсским самоуправлением и другими общественными организациями.',
+  g7:'Налаживаем сотрудничество с обществами инвалидов в других городах Латвии.',
+  g8:'Поддерживаем связь с похожими организациями в других странах Европы.',
+
+  do_eyebrow:'Чем занимаемся',
+  do_h:'Работа, общение и возможность выбраться из дома',
+  do_lead:'Будни общества — это не собрания. Это мастерская, автобус на экскурсию и зал, где в декабре собираются все.',
+  c1_h:'Занятость', c1_p:'В обществе есть настоящие рабочие места. Изделия из флористической мастерской продаём в торговом месте «Dittona nams».',
+  c2_h:'Экскурсии', c2_p:'Ездим в музеи, замки и к ремесленникам. Были в Литве, под Резекне, в Аглоне и в Европарламенте в Брюсселе.',
+  c3_h:'Спорт и игры', c3_p:'Турниры по боулингу и соревнования вместе с другими обществами. Важен азарт, а не результат.',
+  c4_h:'3 декабря', c4_p:'Каждый год отмечаем Международный день людей с инвалидностью — концертом, наградами и общим столом.',
+  c5_h:'Конкурсы витрин', c5_p:'Участвуем в городских конкурсах оформления витрин. В 2016 году заняли 1-е место, на Рождество 2020/2021 — победа.',
+  c6_h:'Курсы и лекции', c6_p:'Проводим обучение, семинары и встречи, которые помогают членам чувствовать себя увереннее в быту и на работе.',
+
+  emp_eyebrow:'Занятость',
+  emp_h:'Работа — лучшая реабилитация',
+  emp_p1:'Для человека с нарушениями движения найти работу — вопрос не умений. Это вопрос о том, предложит ли кто-нибудь вообще попробовать.',
+  emp_p2:'Поэтому общество само является работодателем. В флористической мастерской создаются изделия, которые мы продаём в торговом месте «Dittona nams». Человек получает зарплату, навыки и причину вставать по утрам.',
+  award_t:'«Содействующий занятости» 2020',
+  award_p:'Объединение инвалидов и их друзей «Apeirons» присудило обществу «Ilgas» годовую награду за вовлечение людей с инвалидностью в рынок труда.',
+  award_src:'Apeirons · виртуальная годовая награда 2020',
+
+  tl_eyebrow:'История', tl_h:'Двадцать лет по кусочкам',
+  tl_lead:'Ни одно из этих событий по отдельности не велико. Вместе они — жизнь общества.',
+  ph_photos:'Здесь разместим фото',
+  tl_ph:'К каждому событию добавим снимки из архива общества. Пришлите, что есть — остальное соберём мы.',
+  y1_h:'Общество основано', y1_p:'22 ноября в Даугавпилсе регистрируем общество «Ilgas».',
+  y2_h:'Своё помещение', y2_p:'Получаем постоянное помещение. Тогда в обществе 57 членов.',
+  y3_h:'Первое место и поездка в Литву', y3_p:'1-е место в городском конкурсе витрин, экскурсия в Литву.',
+  y4_h:'Европарламент', y4_p:'Члены общества едут в Брюссель и посещают Европейский парламент.',
+  y5_h:'Годовая награда «Apeirons»', y5_p:'Получаем признание в категории «Содействующий занятости».',
+  y6_h:'Рождественская победа и экскурсии', y6_p:'Победа в конкурсе витрин «Рождество 2020/2021», поездки под Резекне и в Аглону.',
+
+  jn_eyebrow:'Стать членом', jn_h:'Присоединиться может каждый',
+  jn_lead:'Не обязательно жить в центре Даугавпилса и не обязательно знать, чем именно Вы хотите заниматься. Достаточно того, что Вы хотите быть вместе с другими.',
+  jn1_h:'Подайте заявку', jn1_p:'Заполните форму или позвоните. Вопросов немного.',
+  jn2_h:'Связываемся', jn2_p:'Звоним и рассказываем, что происходит в ближайшее время.',
+  jn3_h:'Приходите в гости', jn3_p:'Приходите на улицу Vienības 4, знакомитесь с остальными и решаете сами.',
+  f_name:'Имя, фамилия', f_name_ph:'Ваше имя',
+  f_tel:'Телефон', f_mail:'Эл. почта', f_mail_ph:'Не обязательно',
+  f_how:'Как удобнее связаться', f_how1:'Позвонить', f_how2:'Написать на почту', f_how3:'Сообщением',
+  f_msg:'Что Вас интересует', f_msg_ph:'Например: работа, мероприятия, экскурсии. Не обязательно.',
+  f_note:'Данные используем только для того, чтобы с Вами связаться.',
+  f_send:'Отправить заявку', f_sending:'Отправка…',
+  f_ok:'Спасибо! Заявка получена, свяжемся в ближайшие дни. Это черновик — настоящую заявку никто не отправлял.',
+  f_err:'Пожалуйста, впишите имя и номер телефона.',
+
+  sp_eyebrow:'Поддержать', sp_h:'Как можно поддержать общество',
+  sp_p1:'У общества есть статус организации общественной пользы. Это значит, что предприятия за пожертвование могут получить налоговую льготу.',
+  sp_p2:'Помочь можно и без денег: транспортом для экскурсии, помещением для мероприятия или материалами для мастерской.',
+  ph_bank:'Реквизиты подтверждает общество',
+  r1:'Название', r2:'Рег. №', r3:'Юридический адрес', r4:'Банк', r5:'Счёт',
+  r4v:'Заполняется', r5v:'Заполняется',
+  doc_h:'Документы', doc1:'Устав', doc2:'Годовой отчёт', doc3:'Решение о статусе', doc_soon:'Будет добавлено',
+
+  cn_eyebrow:'Контакты', cn_h:'Приходите или позвоните',
+  cn_lead:'Лучше всего прийти на место. Если это трудно, позвоните — ответим на все вопросы.',
+  cn_adr:'Адрес', cn_tel:'Телефон', cn_mail:'Эл. почта', cn_mail_v:'Заполняется',
+  cn_hrs:'Время работы', cn_hrs_v:'Заполняется',
+  foot_l:'© <span id="yr">2026</span> Общество людей с нарушениями движения «Ilgas»',
+  foot_by:'Черновик страницы подготовила <a href="https://www.raststudio.lv" target="_blank" rel="noopener">rast studija</a>',
+},
+};
+
+let LANG = localStorage.getItem('ilgas-lang') || 'lv';
+if (!I18N[LANG]) LANG = 'lv';
+const T = (k) => (I18N[LANG][k] ?? I18N.lv[k] ?? k);
+
+/* ══════════════════════════════════════════════════════════
+   2. PIEEJAMĪBAS PANELIS
+   ══════════════════════════════════════════════════════════ */
+const A11Y_KEY = 'ilgas-a11y';
+const a11yState = (() => {
+  try { return JSON.parse(localStorage.getItem(A11Y_KEY) || '{}'); } catch (e) { return {}; }
+})();
+
+function saveA11y() { try { localStorage.setItem(A11Y_KEY, JSON.stringify(a11yState)); } catch (e) {} }
+
+function applyA11y() {
+  document.documentElement.style.setProperty('--fscale', a11yState.fs || 1);
+  if (a11yState.contrast) document.documentElement.dataset.contrast = a11yState.contrast;
+  else delete document.documentElement.dataset.contrast;
+  if (a11yState.motion) document.documentElement.dataset.motion = a11yState.motion;
+  else delete document.documentElement.dataset.motion;
+
+  const mark = (sel, attr, val) => document.querySelectorAll(sel + ' button').forEach((b) =>
+    b.setAttribute('aria-pressed', String((b.dataset[attr] || '') === String(val || ''))));
+  mark('#fsRow', 'fs', a11yState.fs || '1');
+  mark('#ctRow', 'ct', a11yState.contrast || '');
+  mark('#moRow', 'mo', a11yState.motion || '');
+  // Lielāki burti = platāka navigācija, tāpēc pārmērām uzreiz.
+  if (typeof fitNav === 'function') fitNav();
+}
+
+const a11yPanel = document.getElementById('a11y');
+const a11yBtn = document.getElementById('a11yBtn');
+a11yBtn.addEventListener('click', () => {
+  const open = a11yPanel.classList.toggle('open');
+  a11yBtn.setAttribute('aria-expanded', String(open));
+});
+document.addEventListener('click', (e) => {
+  if (!a11yPanel.classList.contains('open')) return;
+  if (a11yPanel.contains(e.target) || a11yBtn.contains(e.target)) return;
+  a11yPanel.classList.remove('open');
+  a11yBtn.setAttribute('aria-expanded', 'false');
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && a11yPanel.classList.contains('open')) {
+    a11yPanel.classList.remove('open');
+    a11yBtn.setAttribute('aria-expanded', 'false');
+    a11yBtn.focus();
+  }
+});
+document.getElementById('fsRow').addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  a11yState.fs = b.dataset.fs; saveA11y(); applyA11y();
+});
+document.getElementById('ctRow').addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  a11yState.contrast = b.dataset.ct; saveA11y(); applyA11y();
+});
+document.getElementById('moRow').addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  a11yState.motion = b.dataset.mo; saveA11y(); applyA11y();
+});
+document.getElementById('a11yReset').addEventListener('click', () => {
+  a11yState.fs = '1'; a11yState.contrast = ''; a11yState.motion = '';
+  saveA11y(); applyA11y();
+});
+
+/* ══════════════════════════════════════════════════════════
+   2b. IZVĒLNE MAZĀKOS EKRĀNOS
+   ══════════════════════════════════════════════════════════ */
+const menuBtn = document.getElementById('menuBtn');
+const mobmenu = document.getElementById('mobmenu');
+const closeMenu = () => {
+  mobmenu.classList.remove('open');
+  menuBtn.setAttribute('aria-expanded', 'false');
+};
+menuBtn.addEventListener('click', () => {
+  const open = mobmenu.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded', String(open));
+});
+mobmenu.addEventListener('click', (e) => { if (e.target.closest('a')) closeMenu(); });
+
+/* Saites rādām tikai tad, ja tās tiešām ietilpst. Pārmērām pēc katras
+   burtu lieluma maiņas un pie loga izmēra maiņas. */
+const navIn = document.querySelector('.nav__in');
+function fitNav() {
+  const navEl = document.getElementById('nav');
+  navEl.classList.remove('compact');            // vispirms mērām pilno variantu
+  const tooWide = navIn.scrollWidth > navIn.clientWidth + 1;
+  navEl.classList.toggle('compact', tooWide);
+  if (!tooWide) closeMenu();                    // poga pazuda — izvēlni aizveram
+}
+addEventListener('resize', fitNav);
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && mobmenu.classList.contains('open')) { closeMenu(); menuBtn.focus(); }
+});
+
+/* ══════════════════════════════════════════════════════════
+   3. VALODA
+   ══════════════════════════════════════════════════════════ */
+const heroEl = document.getElementById('heroTitle');
+
+function renderHero(anim) {
+  const text = T('hero_title');
+  const emph = I18N[LANG].heroEmph || 0;
+  const words = text.trim().split(/\s+/);
+  const first = words.length - emph;
+  heroEl.innerHTML = '';
+  const inners = words.map((w, i) => {
+    const mask = document.createElement('span');
+    mask.style.cssText = 'display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em';
+    const inner = document.createElement('span');
+    inner.textContent = w;
+    inner.style.display = 'inline-block';
+    if (i >= first) inner.className = 'em';
+    mask.appendChild(inner);
+    heroEl.appendChild(mask);
+    if (i < words.length - 1) heroEl.appendChild(document.createTextNode(' '));
+    return inner;
+  });
+  if (soft || !anim) return;
+  utils.set(inners, { y: '112%', opacity: 0 });
+  animate(inners, { y: ['112%', '0%'], opacity: [0, 1], duration: 1000,
+    delay: stagger(48, { start: 160 }), ease: 'out(3)' });
+}
+
+function applyLang(anim) {
+  document.documentElement.lang = LANG;
+  document.querySelectorAll('[data-i18n]').forEach((el) => {
+    const v = T(el.dataset.i18n); if (v != null) el.textContent = v;
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+    const v = T(el.dataset.i18nHtml); if (v != null) el.innerHTML = v;
+  });
+  document.querySelectorAll('[data-i18n-attr]').forEach((el) => {
+    el.dataset.i18nAttr.split(';').forEach((pair) => {
+      const [attr, key] = pair.split(':');
+      const v = T(key.trim()); if (v != null) el.setAttribute(attr.trim(), v);
+    });
+  });
+  renderHero(anim);
+  movePill();
+  const y = document.getElementById('yr');
+  if (y) y.textContent = new Date().getFullYear();
+  document.querySelectorAll('#lang button').forEach((b) =>
+    b.setAttribute('aria-pressed', String(b.dataset.lang === LANG)));
+}
+
+const langBox = document.getElementById('lang');
+const langPill = document.getElementById('langPill');
+function movePill() {
+  const btn = langBox.querySelector(`button[data-lang="${LANG}"]`);
+  if (!btn) return;
+  langPill.style.width = btn.offsetWidth + 'px';
+  langPill.style.transform = `translateX(${btn.offsetLeft - 3}px)`;
+}
+langBox.addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-lang]');
+  if (!b || b.dataset.lang === LANG) return;
+  LANG = b.dataset.lang;
+  localStorage.setItem('ilgas-lang', LANG);
+  applyLang(true);
+});
+addEventListener('resize', movePill);
+
+/* ══════════════════════════════════════════════════════════
+   4. PIETEIKUMA FORMA (tikai priekšpuse)
+   ══════════════════════════════════════════════════════════ */
+const jSend = document.getElementById('jSend');
+const jSendLb = jSend.querySelector('span');
+const jNote = document.getElementById('jNote');
+const jOk = document.getElementById('jOk');
+
+jSend.addEventListener('click', () => {
+  if (document.getElementById('botcheck').checked) return;
+  const name = document.getElementById('jName').value.trim();
+  const tel  = document.getElementById('jTel').value.replace(/\D/g, '');
+  if (name.length < 2 || tel.length < 8) {
+    jNote.textContent = T('f_err');
+    jNote.style.color = 'var(--gold-2)';
+    if (!soft) mAnimate(jNote, { x: [0, -5, 5, -3, 0] }, { duration: .32 });
+    setTimeout(() => { jNote.textContent = T('f_note'); jNote.style.color = ''; }, 3000);
+    return;
+  }
+  jSendLb.textContent = T('f_sending');
+  jSend.disabled = true;
+  // Melnrakstā nekas netiek sūtīts.
+  setTimeout(() => {
+    jOk.classList.add('on');
+    jSend.style.display = 'none';
+    jNote.style.display = 'none';
+    if (!soft) mAnimate(jOk, { opacity: [0, 1], y: [10, 0] }, { duration: .45, ease: [.22,.85,.28,1] });
+  }, 700);
+});
+
+/* ══════════════════════════════════════════════════════════
+   5. KUSTĪBA
+   ══════════════════════════════════════════════════════════ */
+const nav = document.getElementById('nav');
+const onScrollNav = () => nav.classList.toggle('scrolled', scrollY > 24);
+onScrollNav();
+addEventListener('scroll', onScrollNav, { passive: true });
+
+if (hasAnim) {
+  scroll(mAnimate('#progress', { scaleX: [0, 1] }, { ease: 'linear' }));
+
+  if (!reduced) {
+    animate(document.getElementById('eyebrow'), {
+      opacity: [0, 1], letterSpacing: ['.36em', '.2em'], duration: 1250, delay: 100, ease: 'out(4)' });
+  }
+
+  // createDrawable uzliek stroke-dasharray, tāpēc pie izslēgtas kustības
+  // to nesaucam — citādi logotipa līnijas paliktu neuzzīmētas.
+  if (!reduced) {
+    animate(svg.createDrawable('.mark-ring, .mark-fig'), {
+      draw: ['0 0', '0 1'], duration: 1500, delay: stagger(150), ease: 'inOut(2)' });
+  }
+
+  document.querySelectorAll('[data-rv]').forEach((el) => {
+    if (reduced) { el.style.opacity = 1; return; }
+    el.style.opacity = 0;
+    inView(el, () => {
+      mAnimate(el, { opacity: [0, 1], y: [24, 0], filter: ['blur(6px)', 'blur(0px)'] },
+        { duration: .85, ease: [.22, .85, .28, 1] });
+    }, { amount: .14, margin: '0px 0px -8% 0px' });
+  });
+
+  /* skaitītāji */
+  if (!reduced) {
+    document.querySelectorAll('[data-count]').forEach((el) => {
+      const target = +el.dataset.count;
+      inView(el, () => {
+        const o = { v: 0 };
+        animate(o, { v: target, duration: 1500, ease: 'out(3)',
+          onUpdate: () => { el.textContent = Math.round(o.v); } });
+      }, { amount: .6 });
+    });
+  }
+
+  /* laika joslas līnija aug līdzi ritināšanai */
+  if (!reduced) {
+    const tl = document.getElementById('timeline');
+    scroll(mAnimate('#tlLine', { height: ['0%', '100%'] }, { ease: 'linear' }),
+      { target: tl, offset: ['start 78%', 'end 92%'] });
+  }
+
+  /* karšu kaskāde */
+  if (!reduced) {
+    document.querySelectorAll('.cards').forEach((box) => {
+      inView(box, () => {
+        mAnimate(box.querySelectorAll('.card'),
+          { opacity: [0, 1], y: [18, 0] },
+          { duration: .55, delay: (i) => i * .06, ease: [.22, .85, .28, 1] });
+      }, { amount: .12 });
+    });
+  }
+}
+
+/* ══════════════════════════════════════════════════════════
+   6. STARTS
+   ══════════════════════════════════════════════════════════ */
+applyA11y();
+applyLang(true);
+fitNav();
+// Fonti ielādējas vēlāk un maina teksta platumu — pārmērām, kad tie ir klāt.
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitNav);
+</script>
+</body>
+</html>
